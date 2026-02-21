@@ -53,7 +53,7 @@ roughly **$15,000–40,000/month** in saved compute, depending on provider.
 
 1. Open Google Colab → New notebook
 2. Runtime → Change runtime type → **T4 GPU**
-3. Run `notebooks/benchmark_nf4.ipynb`
+3. Copy and run `scripts/benchmark_nf4.py`
 
 ### Option B — Local
 
