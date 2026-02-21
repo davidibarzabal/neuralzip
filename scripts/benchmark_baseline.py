@@ -134,7 +134,6 @@ class NeuralZipBenchmark:
         print(f"║  INT8 speed      : {self.results['quantized_avg_tps']:.1f} tok/s".ljust(59) + "║")
         print(f"║  Speedup         : {acc:.2f}x {'✅' if acc >= 1 else '❌ INT8 is slower'}".ljust(59) + "║")
         print("╠" + "═" * 58 + "╣")
-        print("║  CONCLUSION: INT8 loses speed AND accuracy.".ljust(59) + "║")
         print("║  See benchmark_nf4.py for the real solution.".ljust(59) + "║")
         print("╚" + "═" * 58 + "╝")
 
